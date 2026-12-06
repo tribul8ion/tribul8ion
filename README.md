@@ -38,32 +38,32 @@
 <!-- 02 / PUBLIC SIGNAL; eight paired SVGs versioned automatically by the renderer. -->
 <p align="center">
   <picture>
-    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/signal.svg?v=40120ba75f7c" />
-    <img src="./assets/widgets/signal.svg?v=56e8b04ca590" width="100%" alt="Public GitHub statistics: public repositories, merged pull requests, visible contributions in the past year and followers." />
+    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/signal.svg?v=c2a324f7ef6e" />
+    <img src="./assets/widgets/signal.svg?v=2e3693425042" width="100%" alt="Public GitHub statistics: public repositories, merged pull requests, visible contributions in the past year and followers." />
   </picture>
 </p>
 
 <!-- 03 / CONTRIBUTION CALENDAR -->
 <p align="center">
   <picture>
-    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/heatmap.svg?v=fb403c71a7cb" />
-    <img src="./assets/widgets/heatmap.svg?v=2f2785f25064" width="100%" alt="Public contributions during the calendar year, January to December; recent activity is highlighted in warm red." />
+    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/heatmap.svg?v=7bfb24a219e6" />
+    <img src="./assets/widgets/heatmap.svg?v=db94aed778ca" width="100%" alt="Public contributions during the calendar year, January to December; recent activity is highlighted in warm red." />
   </picture>
 </p>
 
 <!-- 04 / CODE FOOTPRINT -->
 <p align="center">
   <picture>
-    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/languages.svg?v=a65d27785c40" />
-    <img src="./assets/widgets/languages.svg?v=fdeef01ca5ad" width="100%" alt="Languages by GitHub-reported code bytes in public non-fork repositories; tiny file types are not shown." />
+    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/languages.svg?v=acabff74f651" />
+    <img src="./assets/widgets/languages.svg?v=d17bc118dfea" width="100%" alt="Languages by GitHub-reported code bytes in public non-fork repositories; tiny file types are not shown." />
   </picture>
 </p>
 
 <!-- 05 / PUBLIC ACTIVITY -->
 <p align="center">
   <picture>
-    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/activity.svg?v=23a9ce47c228" />
-    <img src="./assets/widgets/activity.svg?v=3037332406c4" width="100%" alt="A small feed of recent public GitHub events and contributions." />
+    <source media="(max-width: 800px)" srcset="./assets/widgets/mobile/activity.svg?v=0cd9afc28e7a" />
+    <img src="./assets/widgets/activity.svg?v=f78ebcb858f8" width="100%" alt="A small feed of recent public GitHub events and contributions." />
   </picture>
 </p>
 
